@@ -1,0 +1,30 @@
+{
+ "fr": {
+  "ses": "fr_siwis",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "fr/fr_siwis_1.zip",
+    "bayt": 27453856,
+    "adet": 4297
+   },
+   {
+    "dosya": "fr/fr_siwis_2.zip",
+    "bayt": 27455845,
+    "adet": 4286
+   },
+   {
+    "dosya": "fr/fr_siwis_3.zip",
+    "bayt": 27437727,
+    "adet": 4188
+   },
+   {
+    "dosya": "fr/fr_siwis_4.zip",
+    "bayt": 27418977,
+    "adet": 4234
+   }
+  ],
+  "adet": 17005,
+  "lisans": "Piper fr_FR-siwis-medium, CC-BY 4.0"
+ }
+}
