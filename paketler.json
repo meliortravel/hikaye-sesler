@@ -26,5 +26,33 @@
   ],
   "adet": 17005,
   "lisans": "Piper fr_FR-siwis-medium, CC-BY 4.0"
+ },
+ "es": {
+  "ses": "es_davefx",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "es/es_davefx_1.zip",
+    "bayt": 27653851,
+    "adet": 4165
+   },
+   {
+    "dosya": "es/es_davefx_2.zip",
+    "bayt": 27658927,
+    "adet": 4165
+   },
+   {
+    "dosya": "es/es_davefx_3.zip",
+    "bayt": 27240498,
+    "adet": 4165
+   },
+   {
+    "dosya": "es/es_davefx_4.zip",
+    "bayt": 27354901,
+    "adet": 4164
+   }
+  ],
+  "adet": 16659,
+  "lisans": "Piper es_ES-davefx-medium, CC0"
  }
 }

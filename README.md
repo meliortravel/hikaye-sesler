@@ -3,3 +3,4 @@ Hikâyeyle dil uygulaması için indirilebilir ses paketleri.
 
 - `paketler.json`: hangi dilin hangi paketleri olduğu.
 - `fr/`: Fransızca, Piper `fr_FR-siwis-medium` sesi (CC-BY 4.0, SIWIS veri seti). 17.005 ses, Ogg Opus 24 kbps.
+- `es/`: İspanyolca (İspanya), Piper `es_ES-davefx-medium` sesi (CC0 veri seti ve CC0 temel model; ücretsiz, ticari kullanıma açık). 16.659 ses, Ogg Opus 24 kbps.
