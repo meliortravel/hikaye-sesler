@@ -54,5 +54,33 @@
   ],
   "adet": 16659,
   "lisans": "Piper es_ES-davefx-medium, CC0"
+ },
+ "pt": {
+  "ses": "pt_cadu",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "pt/pt_cadu_1.zip",
+    "bayt": 29490149,
+    "adet": 4157
+   },
+   {
+    "dosya": "pt/pt_cadu_2.zip",
+    "bayt": 29615815,
+    "adet": 4157
+   },
+   {
+    "dosya": "pt/pt_cadu_3.zip",
+    "bayt": 29587152,
+    "adet": 4157
+   },
+   {
+    "dosya": "pt/pt_cadu_4.zip",
+    "bayt": 29732564,
+    "adet": 4154
+   }
+  ],
+  "adet": 16625,
+  "lisans": "Piper pt_BR-cadu-medium, CC0"
  }
 }
