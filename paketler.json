@@ -82,5 +82,33 @@
   ],
   "adet": 16625,
   "lisans": "Piper pt_BR-cadu-medium, CC0"
+ },
+ "it": {
+  "ses": "it_paola",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "it/it_paola_1.zip",
+    "bayt": 25293328,
+    "adet": 4221
+   },
+   {
+    "dosya": "it/it_paola_2.zip",
+    "bayt": 25546978,
+    "adet": 4221
+   },
+   {
+    "dosya": "it/it_paola_3.zip",
+    "bayt": 25548077,
+    "adet": 4221
+   },
+   {
+    "dosya": "it/it_paola_4.zip",
+    "bayt": 24852990,
+    "adet": 4219
+   }
+  ],
+  "adet": 16882,
+  "lisans": "Piper it_IT-paola-medium, CC0"
  }
 }
