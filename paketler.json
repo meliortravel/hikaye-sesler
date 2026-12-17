@@ -222,5 +222,33 @@
   ],
   "adet": 16876,
   "lisans": "Piper pl_PL-mc_speech-medium, CC0"
+ },
+ "ar": {
+  "ses": "ar_clartts",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "ar/ar_clartts_1.zip",
+    "bayt": 14120377,
+    "adet": 2964
+   },
+   {
+    "dosya": "ar/ar_clartts_2.zip",
+    "bayt": 14175084,
+    "adet": 2964
+   },
+   {
+    "dosya": "ar/ar_clartts_3.zip",
+    "bayt": 13975189,
+    "adet": 2964
+   },
+   {
+    "dosya": "ar/ar_clartts_4.zip",
+    "bayt": 14457572,
+    "adet": 2962
+   }
+  ],
+  "adet": 11854,
+  "lisans": "Piper ar_JO-clartts-medium, CC BY 4.0 (ClArTTS)"
  }
 }
