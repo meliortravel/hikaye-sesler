@@ -166,5 +166,33 @@
   ],
   "adet": 16724,
   "lisans": "Piper nl_NL-pim-medium, CC0"
+ },
+ "ru": {
+  "ses": "ru_denis",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "ru/ru_denis_1.zip",
+    "bayt": 29964853,
+    "adet": 4227
+   },
+   {
+    "dosya": "ru/ru_denis_2.zip",
+    "bayt": 29691723,
+    "adet": 4227
+   },
+   {
+    "dosya": "ru/ru_denis_3.zip",
+    "bayt": 29452280,
+    "adet": 4227
+   },
+   {
+    "dosya": "ru/ru_denis_4.zip",
+    "bayt": 28920627,
+    "adet": 4224
+   }
+  ],
+  "adet": 16905,
+  "lisans": "Piper ru_RU-denis-medium, CC0"
  }
 }

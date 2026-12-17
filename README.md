@@ -8,3 +8,4 @@ Hikâyeyle dil uygulaması için indirilebilir ses paketleri.
 - `it/`: İtalyanca, Piper `it_IT-paola-medium` sesi (CC0 veri seti; ücretsiz, ticari kullanıma açık). 16.882 ses, Ogg Opus 24 kbps.
 - `de/`: Almanca, Piper `de_DE-thorsten-medium` sesi (CC0 veri seti; ücretsiz, ticari kullanıma açık). 16.886 ses, Ogg Opus 24 kbps.
 - `nl/`: Felemenkçe, Piper `nl_NL-pim-medium` sesi (CC0 veri seti ve CC0 temel model; ücretsiz, ticari kullanıma açık). 16.724 ses, Ogg Opus 24 kbps.
+- `ru/`: Rusça, Piper `ru_RU-denis-medium` sesi (CC0 veri seti ve CC0 temel model; ücretsiz, ticari kullanıma açık). 16.905 ses, Ogg Opus 24 kbps.
