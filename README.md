@@ -6,3 +6,4 @@ Hikâyeyle dil uygulaması için indirilebilir ses paketleri.
 - `es/`: İspanyolca (İspanya), Piper `es_ES-davefx-medium` sesi (CC0 veri seti ve CC0 temel model; ücretsiz, ticari kullanıma açık). 16.659 ses, Ogg Opus 24 kbps.
 - `pt/`: Portekizce (Brezilya), Piper `pt_BR-cadu-medium` sesi (CC0 veri seti ve CC0 temel model; ücretsiz, ticari kullanıma açık). 16.625 ses, Ogg Opus 24 kbps.
 - `it/`: İtalyanca, Piper `it_IT-paola-medium` sesi (CC0 veri seti; ücretsiz, ticari kullanıma açık). 16.882 ses, Ogg Opus 24 kbps.
+- `de/`: Almanca, Piper `de_DE-thorsten-medium` sesi (CC0 veri seti; ücretsiz, ticari kullanıma açık). 16.886 ses, Ogg Opus 24 kbps.

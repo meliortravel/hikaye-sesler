@@ -110,5 +110,33 @@
   ],
   "adet": 16882,
   "lisans": "Piper it_IT-paola-medium, CC0"
+ },
+ "de": {
+  "ses": "de_thorsten",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "de/de_thorsten_1.zip",
+    "bayt": 27067358,
+    "adet": 4222
+   },
+   {
+    "dosya": "de/de_thorsten_2.zip",
+    "bayt": 27017488,
+    "adet": 4222
+   },
+   {
+    "dosya": "de/de_thorsten_3.zip",
+    "bayt": 26946293,
+    "adet": 4222
+   },
+   {
+    "dosya": "de/de_thorsten_4.zip",
+    "bayt": 26221849,
+    "adet": 4220
+   }
+  ],
+  "adet": 16886,
+  "lisans": "Piper de_DE-thorsten-medium, CC0"
  }
 }
