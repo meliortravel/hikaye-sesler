@@ -138,5 +138,33 @@
   ],
   "adet": 16886,
   "lisans": "Piper de_DE-thorsten-medium, CC0"
+ },
+ "nl": {
+  "ses": "nl_pim",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "nl/nl_pim_1.zip",
+    "bayt": 32002499,
+    "adet": 4181
+   },
+   {
+    "dosya": "nl/nl_pim_2.zip",
+    "bayt": 32700295,
+    "adet": 4181
+   },
+   {
+    "dosya": "nl/nl_pim_3.zip",
+    "bayt": 32365850,
+    "adet": 4181
+   },
+   {
+    "dosya": "nl/nl_pim_4.zip",
+    "bayt": 31883472,
+    "adet": 4181
+   }
+  ],
+  "adet": 16724,
+  "lisans": "Piper nl_NL-pim-medium, CC0"
  }
 }
