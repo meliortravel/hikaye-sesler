@@ -194,5 +194,33 @@
   ],
   "adet": 16905,
   "lisans": "Piper ru_RU-denis-medium, CC0"
+ },
+ "pl": {
+  "ses": "pl_mc",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "pl/pl_mc_1.zip",
+    "bayt": 25043278,
+    "adet": 4219
+   },
+   {
+    "dosya": "pl/pl_mc_2.zip",
+    "bayt": 25225861,
+    "adet": 4219
+   },
+   {
+    "dosya": "pl/pl_mc_3.zip",
+    "bayt": 24991160,
+    "adet": 4219
+   },
+   {
+    "dosya": "pl/pl_mc_4.zip",
+    "bayt": 24985627,
+    "adet": 4219
+   }
+  ],
+  "adet": 16876,
+  "lisans": "Piper pl_PL-mc_speech-medium, CC0"
  }
 }
