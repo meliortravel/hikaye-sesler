@@ -250,5 +250,33 @@
   ],
   "adet": 11854,
   "lisans": "Piper ar_JO-clartts-medium, CC BY 4.0 (ClArTTS)"
+ },
+ "ko": {
+  "ses": "ko_melo",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "ko/ko_melo_1.zip",
+    "bayt": 33579333,
+    "adet": 4115
+   },
+   {
+    "dosya": "ko/ko_melo_2.zip",
+    "bayt": 33863773,
+    "adet": 4115
+   },
+   {
+    "dosya": "ko/ko_melo_3.zip",
+    "bayt": 33160234,
+    "adet": 4115
+   },
+   {
+    "dosya": "ko/ko_melo_4.zip",
+    "bayt": 33586787,
+    "adet": 4113
+   }
+  ],
+  "adet": 16458,
+  "lisans": "MeloTTS Korean (myshell-ai), MIT"
  }
 }

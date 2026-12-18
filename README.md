@@ -11,3 +11,4 @@ Hikâyeyle dil uygulaması için indirilebilir ses paketleri.
 - `ru/`: Rusça, Piper `ru_RU-denis-medium` sesi (CC0 veri seti ve CC0 temel model; ücretsiz, ticari kullanıma açık). 16.905 ses, Ogg Opus 24 kbps.
 - `pl/`: Lehçe, Piper `pl_PL-mc_speech-medium` sesi (CC0 veri seti ve CC0 temel model; ücretsiz, ticari kullanıma açık). 16.876 ses, Ogg Opus 24 kbps.
 - `ar/`: Arapça, Piper `ar_JO-clartts-medium` sesi (ClArTTS veri seti, CC BY 4.0; ücretsiz, ticari kullanıma açık, kaynak gösterme zorunlu: “ClArTTS, clartts.com”). 11.854 ses, Ogg Opus 24 kbps. Harekesiz hikâye cümleleri pakette yok; onları cihazın kendi sesi okur.
+- `ko/`: Korece, MeloTTS Korean sesi (myshell-ai/MeloTTS, MIT lisansı; ücretsiz, ticari kullanıma açık). 16458 ses, Ogg Opus 24 kbps.
