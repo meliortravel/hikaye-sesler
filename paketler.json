@@ -278,5 +278,31 @@
   ],
   "adet": 16458,
   "lisans": "MeloTTS Korean (myshell-ai), MIT"
+ },
+ "el": {
+  "ses": "el_rapunzelina",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "el/el_rapunzelina_1.zip",
+    "bayt": 44243163,
+    "adet": 4095
+   },
+   {
+    "dosya": "el/el_rapunzelina_2.zip",
+    "bayt": 43605035,
+    "adet": 4095
+   },
+   {
+    "dosya": "el/el_rapunzelina_3.zip",
+    "bayt": 43898271,
+    "adet": 4095
+   },
+   {
+    "dosya": "el/el_rapunzelina_4.zip",
+    "bayt": 44398715,
+    "adet": 4093
+   }
+  ]
  }
 }
