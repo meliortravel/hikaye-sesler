@@ -22,9 +22,14 @@
     "dosya": "fr/fr_siwis_4.zip",
     "bayt": 27418977,
     "adet": 4234
+   },
+   {
+    "dosya": "fr/fr_siwis_5.zip",
+    "bayt": 493065,
+    "adet": 76
    }
   ],
-  "adet": 17005,
+  "adet": 17081,
   "lisans": "Piper fr_FR-siwis-medium, CC-BY 4.0"
  },
  "es": {
@@ -50,9 +55,14 @@
     "dosya": "es/es_davefx_4.zip",
     "bayt": 27354901,
     "adet": 4164
+   },
+   {
+    "dosya": "es/es_davefx_5.zip",
+    "bayt": 331300,
+    "adet": 57
    }
   ],
-  "adet": 16659,
+  "adet": 16716,
   "lisans": "Piper es_ES-davefx-medium, CC0"
  },
  "pt": {
@@ -78,9 +88,14 @@
     "dosya": "pt/pt_cadu_4.zip",
     "bayt": 29732564,
     "adet": 4154
+   },
+   {
+    "dosya": "pt/pt_cadu_5.zip",
+    "bayt": 427399,
+    "adet": 69
    }
   ],
-  "adet": 16625,
+  "adet": 16694,
   "lisans": "Piper pt_BR-cadu-medium, CC0"
  },
  "it": {
@@ -106,9 +121,14 @@
     "dosya": "it/it_paola_4.zip",
     "bayt": 24852990,
     "adet": 4219
+   },
+   {
+    "dosya": "it/it_paola_5.zip",
+    "bayt": 226475,
+    "adet": 42
    }
   ],
-  "adet": 16882,
+  "adet": 16924,
   "lisans": "Piper it_IT-paola-medium, CC0"
  },
  "de": {
@@ -134,9 +154,14 @@
     "dosya": "de/de_thorsten_4.zip",
     "bayt": 26221849,
     "adet": 4220
+   },
+   {
+    "dosya": "de/de_thorsten_5.zip",
+    "bayt": 449374,
+    "adet": 96
    }
   ],
-  "adet": 16886,
+  "adet": 16982,
   "lisans": "Piper de_DE-thorsten-medium, CC0"
  },
  "nl": {
@@ -162,9 +187,14 @@
     "dosya": "nl/nl_pim_4.zip",
     "bayt": 31883472,
     "adet": 4181
+   },
+   {
+    "dosya": "nl/nl_pim_5.zip",
+    "bayt": 522008,
+    "adet": 88
    }
   ],
-  "adet": 16724,
+  "adet": 16812,
   "lisans": "Piper nl_NL-pim-medium, CC0"
  },
  "ru": {
@@ -190,9 +220,14 @@
     "dosya": "ru/ru_denis_4.zip",
     "bayt": 28920627,
     "adet": 4224
+   },
+   {
+    "dosya": "ru/ru_denis_5.zip",
+    "bayt": 355701,
+    "adet": 66
    }
   ],
-  "adet": 16905,
+  "adet": 16971,
   "lisans": "Piper ru_RU-denis-medium, CC0"
  },
  "pl": {
@@ -218,9 +253,14 @@
     "dosya": "pl/pl_mc_4.zip",
     "bayt": 24985627,
     "adet": 4219
+   },
+   {
+    "dosya": "pl/pl_mc_5.zip",
+    "bayt": 311107,
+    "adet": 68
    }
   ],
-  "adet": 16876,
+  "adet": 16944,
   "lisans": "Piper pl_PL-mc_speech-medium, CC0"
  },
  "ar": {
@@ -302,8 +342,14 @@
     "dosya": "el/el_rapunzelina_4.zip",
     "bayt": 44398715,
     "adet": 4093
+   },
+   {
+    "dosya": "el/el_rapunzelina_5.zip",
+    "bayt": 1118234,
+    "adet": 106
    }
-  ]
+  ],
+  "adet": 16484
  },
  "fa": {
   "ses": "fa_amir",
@@ -329,6 +375,7 @@
     "bayt": 24447916,
     "adet": 4053
    }
-  ]
+  ],
+  "adet": 16221
  }
 }
