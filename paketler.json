@@ -286,9 +286,14 @@
     "dosya": "ar/ar_clartts_4.zip",
     "bayt": 14457572,
     "adet": 2962
+   },
+   {
+    "dosya": "ar/ar_clartts_5.zip",
+    "bayt": 464103,
+    "adet": 97
    }
   ],
-  "adet": 11854,
+  "adet": 11951,
   "lisans": "Piper ar_JO-clartts-medium, CC BY 4.0 (ClArTTS)"
  },
  "ko": {
@@ -314,9 +319,14 @@
     "dosya": "ko/ko_melo_4.zip",
     "bayt": 33586787,
     "adet": 4113
+   },
+   {
+    "dosya": "ko/ko_melo_5.zip",
+    "bayt": 1480585,
+    "adet": 207
    }
   ],
-  "adet": 16458,
+  "adet": 16665,
   "lisans": "MeloTTS Korean (myshell-ai), MIT"
  },
  "el": {
