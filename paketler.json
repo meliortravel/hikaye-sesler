@@ -304,5 +304,31 @@
     "adet": 4093
    }
   ]
+ },
+ "fa": {
+  "ses": "fa_amir",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "fa/fa_amir_1.zip",
+    "bayt": 24562237,
+    "adet": 4056
+   },
+   {
+    "dosya": "fa/fa_amir_2.zip",
+    "bayt": 24858261,
+    "adet": 4056
+   },
+   {
+    "dosya": "fa/fa_amir_3.zip",
+    "bayt": 24688136,
+    "adet": 4056
+   },
+   {
+    "dosya": "fa/fa_amir_4.zip",
+    "bayt": 24447916,
+    "adet": 4053
+   }
+  ]
  }
 }

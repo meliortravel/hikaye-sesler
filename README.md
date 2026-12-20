@@ -13,3 +13,4 @@ Hikâyeyle dil uygulaması için indirilebilir ses paketleri.
 - `el/`: Yunanca, Piper `el_GR-rapunzelina-low` sesi (veri seti CC0, Kaggle Greek Single Speaker; temel model Piper en_US-ryan). 16.378 ses, Ogg Opus 24 kbps.
 - `ar/`: Arapça, Piper `ar_JO-clartts-medium` sesi (ClArTTS veri seti, CC BY 4.0; ücretsiz, ticari kullanıma açık, kaynak gösterme zorunlu: “ClArTTS, clartts.com”). 11.854 ses, Ogg Opus 24 kbps. Harekesiz hikâye cümleleri pakette yok; onları cihazın kendi sesi okur.
 - `ko/`: Korece, MeloTTS Korean sesi (myshell-ai/MeloTTS, MIT lisansı; ücretsiz, ticari kullanıma açık). 16458 ses, Ogg Opus 24 kbps.
+- `fa/`: Farsça, Piper `fa_IR-amir-medium` sesi (veri seti CC0; ücretsiz, ticari kullanıma açık). 16.221 ses, Ogg Opus 24 kbps.
