@@ -387,5 +387,42 @@
    }
   ],
   "adet": 16221
+ },
+ "en": {
+  "ses": "en_emma",
+  "surum": 1,
+  "paketler": [
+   {
+    "dosya": "en/en_emma_1.zip",
+    "bayt": 23620641,
+    "adet": 3473
+   },
+   {
+    "dosya": "en/en_emma_2.zip",
+    "bayt": 22907509,
+    "adet": 3473
+   },
+   {
+    "dosya": "en/en_emma_3.zip",
+    "bayt": 23337054,
+    "adet": 3473
+   },
+   {
+    "dosya": "en/en_emma_4.zip",
+    "bayt": 23635390,
+    "adet": 3473
+   },
+   {
+    "dosya": "en/en_emma_5.zip",
+    "bayt": 23463542,
+    "adet": 3473
+   },
+   {
+    "dosya": "en/en_emma_6.zip",
+    "bayt": 23360714,
+    "adet": 3471
+   }
+  ],
+  "adet": 20836
  }
 }
